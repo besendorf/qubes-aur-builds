@@ -1,0 +1,4 @@
+# Example names. Check effective policy order before deployment.
+local.Qaur * * @dispvm deny
+local.Qaur + arch-aur-test @dispvm:aur-build-dvm allow user=aurbuild
+local.Qaur * * * deny
